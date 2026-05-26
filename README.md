@@ -118,15 +118,15 @@ Python • Pandas • Scikit-learn • Matplotlib
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=PrasadKasabe&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PrasadKasabe&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrasadKasabe&layout=compact&theme=tokyonight" />
 </p>
 
 ---
@@ -134,11 +134,11 @@ Python • Pandas • Scikit-learn • Matplotlib
 ## 🌐 Connect With Me
 
 <p>
-  <a href="https://github.com/YOUR_USERNAME" target="_blank">
+  <a href="https://github.com/PrasadKasabe" target="_blank">
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
 
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_ID" target="_blank">
+  <a href="https://linkedin.com/in/prasad-kasabe-bb56b5302" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </p>
