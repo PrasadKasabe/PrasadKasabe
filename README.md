@@ -1,101 +1,148 @@
 <h1 align="center">Hi 👋, I'm Prasad Kasabe</h1>
+<h3 align="center">🚀 Aspiring Data Scientist | AI/ML Enthusiast | Backend Developer</h3>
 
-<h3 align="center">
-🚀 Aspiring Data Scientist | AI/ML Enthusiast | Backend Developer
-</h3>
+---
 
-<hr>
+## 💫 About Me
 
-<h2>💫 About Me</h2>
+🎓 B.Tech Information Technology Student at Sandip Institute
 
-<ul>
-  <li>🎓 B.Tech Information Technology Student at Sandip Institute</li>
-  <li>📊 Passionate about Data Science, Artificial Intelligence & Machine Learning</li>
-  <li>💻 Interested in Backend Development and Scalable Systems</li>
-  <li>🌱 Currently Learning:
-    <ul>
-      <li>Machine Learning</li>
-      <li>Django & Flask</li>
-      <li>System Design</li>
-      <li>Docker</li>
-      <li>APIs & Deployment</li>
-    </ul>
-  </li>
-  <li>🚀 Building Real-World AI Projects</li>
-  <li>🔥 Exploring Open Source & Competitive Programming</li>
-  <li>🎯 Goal: Become AI/ML Engineer & Full Stack Developer</li>
-</ul>
+📊 Passionate about:
+- Data Science
+- Artificial Intelligence
+- Machine Learning
 
-<hr>
+💻 Interested in:
+- Backend Development
+- Scalable Systems
+- AI-powered Applications
 
-<h2>🛠️ Tech Stack</h2>
+🌱 Currently Learning:
+- Machine Learning
+- Django & Flask
+- System Design
+- Docker
+- APIs & Deployment
 
-<h3>👨‍💻 Programming Languages</h3>
+🚀 Building Real-World AI Projects  
+🔥 Exploring Open Source & Competitive Programming  
 
+🎯 Goal:
+Become an AI/ML Engineer & Full Stack Developer
+
+---
+
+## 🛠️ Tech Stack
+
+### 👨‍💻 Programming Languages
 <p>
-Python • Java • JavaScript • C • C++ • HTML • CSS
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,html,css" />
 </p>
 
-<h3>⚡ Frameworks & Libraries</h3>
-
+### ⚡ Frameworks & Libraries
 <p>
-Django • Flask • Bootstrap • Node.js Basics
+  <img src="https://skillicons.dev/icons?i=django,flask,bootstrap,nodejs" />
 </p>
 
-<h3>📚 Data Science & ML Libraries</h3>
+---
+
+## 📚 Data Science & Machine Learning
 
 <p>
-NumPy • Pandas • Matplotlib • Scikit-learn • OpenCV • TensorFlow (Learning)
+  <img src="https://skillicons.dev/icons?i=tensorflow" />
 </p>
 
-<h3>🗄️ Databases</h3>
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- OpenCV
+- TensorFlow (Learning)
+
+---
+
+## 🗄️ Databases
 
 <p>
-MySQL • PostgreSQL • SQLite
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite" />
 </p>
 
-<h3>☁️ Tools & Technologies</h3>
+---
+
+## ☁️ Tools & Technologies
 
 <p>
-Git • GitHub • Docker • VS Code • Linux
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux" />
 </p>
 
-<hr>
+---
 
-<h2>🚀 Current Learning Journey</h2>
+## 🚀 Current Learning Journey
 
-<ul>
-  <li>✅ Data Structures & Algorithms</li>
-  <li>✅ Machine Learning Projects</li>
-  <li>✅ Backend APIs Development</li>
-  <li>✅ Django Full Stack Development</li>
-  <li>✅ Docker & Deployment</li>
-  <li>✅ Git & GitHub Collaboration</li>
-</ul>
+✅ Data Structures & Algorithms  
+✅ Machine Learning Projects  
+✅ Backend APIs Development  
+✅ Django Full Stack Development  
+✅ Docker & Deployment  
+✅ Git & GitHub Collaboration  
 
-<hr>
+---
 
-<h2>📌 Featured Projects</h2>
+## 📌 Featured Projects
 
-<h3>🔹 AI Note Summarizer</h3>
-
-<p>
+### 🔹 AI Note Summarizer
 AI-powered application that summarizes long notes using NLP techniques.
-</p>
 
-<b>Tech Used:</b>
-
-<p>
+#### 🛠️ Tech Used
 Python • NLP • Flask • Machine Learning
-</p>
 
-<h3>🔹 Student Performance Predictor</h3>
+---
 
-<p>
+### 🔹 Student Performance Predictor
 Machine Learning model that predicts student exam performance.
+
+#### 🛠️ Tech Used
+Python • Pandas • Scikit-learn • Matplotlib
+
+---
+
+## 📜 Certifications
+
+- Python for Data Science
+- Machine Learning Fundamentals
+- AI Workshop Participation
+- Competitive Programming Participation
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
 </p>
 
-<b>Tech Used:</b>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🌐 Connect With Me
 
 <p>
-Python •
+  <a href="https://github.com/YOUR_USERNAME" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_ID" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">⭐ Learning AI | Building Projects | Growing Every Day ⭐</h3>
