@@ -1,113 +1,89 @@
 <h1 align="center">Hi 👋, I'm Prasad Kasabe</h1>
-<h3 align="center">🚀 Aspiring Data Scientist | AI/ML Enthusiast | Backend Developer</h3>
+<h3 align="center">🚀 Aspiring AI & Data Analyst | B.Tech IT 2027</h3>
+
+<p align="center">
+  <b>Python | SQL | Machine Learning | Power BI | GenAI | LLM | RAG</b>
+</p>
+
+<p align="center"><i>Turning data into insights and ideas into AI-powered applications</i></p>
 
 ---
 
 ## 💫 About Me
 
-🎓 B.Tech Information Technology Student at Sandip Institute
-
-📊 Passionate about:
-- Data Science
-- Artificial Intelligence
-- Machine Learning
-
-💻 Interested in:
-- Backend Development
-- Scalable Systems
-- AI-powered Applications
-
-🌱 Currently Learning:
-- Machine Learning
-- Django & Flask
-- System Design
-- Docker
-- APIs & Deployment
-
-🚀 Building Real-World AI Projects  
-🔥 Exploring Open Source & Competitive Programming  
-
-🎯 Goal:
-Become an AI/ML Engineer & Full Stack Developer
+- 🎓 B.Tech Information Technology student at Sandip Institute (Class of 2027)
+- 📊 Passionate about **Data Analytics, AI and Machine Learning**
+- 🤖 Exploring **Generative AI, LLMs and RAG**
+- 💻 Interested in backend development and AI-powered applications
+- 🎯 **Goal:** to build a career as an AI & Data Analyst
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 👨‍💻 Programming Languages
+### 📊 Data Analytics
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,html,css" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" alt="Power BI" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
 </p>
 
-### ⚡ Frameworks & Libraries
+### 🤖 AI & Machine Learning
 <p>
-  <img src="https://skillicons.dev/icons?i=django,flask,bootstrap,nodejs" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/TensorFlow-Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow (learning)" />
+  <img src="https://img.shields.io/badge/GenAI%20%7C%20LLM%20%7C%20RAG-Exploring-8A2BE2?style=for-the-badge" alt="GenAI, LLM, RAG (exploring)" />
 </p>
 
----
-
-## 📚 Data Science & Machine Learning
-
+### 👨‍💻 Languages & Frameworks
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow" />
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,html,css,django,flask,bootstrap,nodejs" />
 </p>
 
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn
-- OpenCV
-- TensorFlow (Learning)
-
----
-
-## 🗄️ Databases
-
+### 🗄️ Databases & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite,git,github,docker,vscode,linux" />
 </p>
-
----
-
-## ☁️ Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux" />
-</p>
-
----
-
-## 🚀 Current Learning Journey
-
-✅ Data Structures & Algorithms  
-✅ Machine Learning Projects  
-✅ Backend APIs Development  
-✅ Django Full Stack Development  
-✅ Docker & Deployment  
-✅ Git & GitHub Collaboration  
 
 ---
 
 ## 📌 Featured Projects
 
+### 🔹 DMart Sales Dashboard
+Interactive Power BI dashboard analysing sales and profit by category, city, payment method and month.
+
+**Tech:** Power BI • [View project](https://github.com/PrasadKasabe/dmart-sales-dashboard)
+
 ### 🔹 AI Note Summarizer
 AI-powered application that summarizes long notes using NLP techniques.
 
-#### 🛠️ Tech Used
-Python • NLP • Flask • Machine Learning
-
----
+**Tech:** Python • NLP • Flask • Machine Learning
 
 ### 🔹 Student Performance Predictor
-Machine Learning model that predicts student exam performance.
+Machine learning model that predicts student exam performance.
 
-#### 🛠️ Tech Used
-Python • Pandas • Scikit-learn • Matplotlib
+**Tech:** Python • Pandas • Scikit-learn • Matplotlib
 
 ---
 
-## 📜 Certifications
+## 🌱 Currently Learning
 
+Generative AI • LLMs • RAG • Machine Learning • SQL • Django & Flask • APIs & Deployment • Docker • System Design • Data Structures & Algorithms
+
+---
+
+## 📜 Certifications & Participation
+
+| Certification | Issuer | Date |
+|---|---|---|
+| Data Fundamentals | IBM | Dec 2026 |
+| Generative AI Essentials: Using LLMs to Work with Data | IBM | Dec 2026 |
+| Tata Group: GenAI Powered Data Analytics Job Simulation | Forage | Jun 2025 |
+
+**Also:**
 - Python for Data Science
 - Machine Learning Fundamentals
 - AI Workshop Participation
@@ -122,7 +98,7 @@ Python • Pandas • Scikit-learn • Matplotlib
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PrasadKasabe&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=PrasadKasabe&theme=tokyonight" />
 </p>
 
 <p align="center">
@@ -134,13 +110,8 @@ Python • Pandas • Scikit-learn • Matplotlib
 ## 🌐 Connect With Me
 
 <p>
-  <a href="https://github.com/PrasadKasabe" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-
-  <a href="https://linkedin.com/in/prasad-kasabe-bb56b5302" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
+  <a href="https://github.com/PrasadKasabe"><img src="https://skillicons.dev/icons?i=github" /></a>
+  <a href="https://linkedin.com/in/prasad-kasabe-bb56b5302"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
 </p>
 
 ---
