@@ -40,7 +40,7 @@
 
 ### 👨‍💻 Languages & Frameworks
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,html,css,django,flask,bootstrap,nodejs" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,django" />
 </p>
 
 ### 🗄️ Databases & Tools
